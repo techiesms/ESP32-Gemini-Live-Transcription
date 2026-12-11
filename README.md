@@ -66,9 +66,9 @@ Gemini Live works like a **phone call**:
 | VDD | 3V3 |
 | GND | GND |
 | L/R | GND *(selects the left channel)* |
-| SD | GPIO 4 |
-| SCK | GPIO 5 |
-| WS | GPIO 6 |
+| SCK | GPIO 4 |
+| WS | GPIO 5 |
+| SD | GPIO 6 |
 
 > ⚠️ Power the INMP441 from **3.3 V only**, not 5 V.
 > Different INMP441 modules place the pins differently, so always follow the labels printed on your module.
@@ -162,7 +162,7 @@ The live corrections use **backspace characters**, and the **Arduino IDE Serial 
 | `MODEL` | `gemini-3.5-transcribe-live` | Transcription-only Live model |
 | `USE_BACKSPACE` | `true` | `true` = live typing with corrections; `false` = print finished lines only |
 | `MIC_SHIFT` | `14` | Mic volume; smaller = louder (try 11–12 if quiet) |
-| `MIC_SCK / MIC_WS / MIC_SD` | `5 / 6 / 4` | Mic pins |
+| `MIC_SCK / MIC_WS / MIC_SD` | `4 / 5 / 6` | Mic pins |
 | `BUTTON_PIN` | `0` | BOOT button, used for start/stop |
 
 ---
