@@ -75,9 +75,9 @@ const char* MODEL = "gemini-3.5-transcribe-live";   // transcription-only Live m
 const bool USE_BACKSPACE = true;
 
 // ---------------- 2. MIC ----------------
-#define MIC_SCK 5
-#define MIC_WS  6
-#define MIC_SD  4
+#define MIC_SCK 4
+#define MIC_WS  5
+#define MIC_SD  6
 
 const int SAMPLE_RATE = 16000;
 const int CHUNK       = SAMPLE_RATE / 10;   // 100 ms = 1600 samples
